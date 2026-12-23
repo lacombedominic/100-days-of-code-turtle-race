@@ -1,0 +1,2 @@
+# This will be a turtle race, creating multiple Turtle objects, each has a different state in terms of color and speed.
+# The speed of each turtle will be random and the starting point will be along different positions along the vertical axis.
