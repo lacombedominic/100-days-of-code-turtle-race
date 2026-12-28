@@ -1,3 +1,4 @@
+import turtle
 from turtle import Turtle, Screen
 import random
 
@@ -5,10 +6,17 @@ screen = Screen()
 screen.setup(width=500, height=400)
 user_bet = screen.textinput(title="Make your bet", prompt="Who do you think will win the race?: ")
 colors = ["red", "orange", "yellow", "green", "blue", "purple"]
+turtles = []
+starting_positions = [(-230, -60), (-230, -40), (-230, -20), (-230, 0), (-230, 20), (-230, 40), (-230, 60)]
 
-tim = Turtle(shape="turtle")
-tim.penup()
-tim.goto(-230, -60)
+for color in colors:
+    turtle = Turtle()
+    turtle.color(color)
+
+
+# tim = Turtle(shape="turtle")
+# tim.penup()
+# tim.goto(-230, -60)
 
 # tyge = Turtle()
 # tyge.penup()
